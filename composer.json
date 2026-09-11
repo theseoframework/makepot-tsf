@@ -1,0 +1,30 @@
+{
+	"name": "theseoframework/makepot-tsf",
+	"description": "WP-CLI i18n make-pot wrapper for TSF WordPress plugin family, without WordPress.",
+	"keywords": [
+		"i18n",
+		"pot",
+		"wordpress",
+		"wp-cli",
+		"tsf"
+	],
+	"type": "project",
+	"license": "GPL-3.0-only",
+	"homepage": "https://theseoframework.com/",
+	"authors": [
+		{
+			"name": "Sybre Waaijer",
+			"email": "sybrew@users.noreply.github.com",
+			"homepage": "https://cyberwire.nl/",
+			"role": "Developer"
+		}
+	],
+	"require": {
+		"php": "~7.4 || ^8.0 || ^8.1 || ^8.2 || ^8.3 || ^8.4",
+		"ext-mbstring": "*",
+		"wp-cli/i18n-command": "2.6.5",
+		"wp-cli/wp-cli": "2.12.0"
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true
+}
