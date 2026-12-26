@@ -16,6 +16,8 @@ This package helps you generate POT files for TSF product family, using WP-CLI i
 1. Enter: `git pull`.
 1. Enter: `composer install`.
 
+If Composer reports that your lock file pins an older version of Gettext or Peast, run `composer update gettext/gettext mck89/peast` once to install the PHP 8.6 fixes.
+
 ## Usage
 
 1. Open Terminal.
